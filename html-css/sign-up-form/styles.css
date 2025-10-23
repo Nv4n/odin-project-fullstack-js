@@ -1,0 +1,18 @@
+:root {
+    --green: #596D48;
+    --border: #E5E7EB;
+
+    font-family: "Norse-Bold.otf", sans-serif;
+}
+
+input{
+    
+}
+
+:invalid {
+    border-color: red;
+}
+
+input:focus {
+    border-color: lightblue
+}
