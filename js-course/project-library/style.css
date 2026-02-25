@@ -1,0 +1,15 @@
+.book-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+    width: 12rem;
+    padding: 1rem;
+}
