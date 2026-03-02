@@ -1,6 +1,6 @@
 .book-list {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template: auto / repeat(auto-fill, minmax(250px, 1fr));
     gap: 0.5rem
 }
 
@@ -12,4 +12,15 @@
     border-radius: 1rem;
     width: 12rem;
     padding: 1rem;
+}
+
+.dialog {
+    margin: 1rem;
+}
+
+.form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
 }
