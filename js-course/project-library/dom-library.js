@@ -9,6 +9,13 @@ export function displayBooks(books) {
 	});
 }
 
+export function addBookEl(book) {
+	const bookList = document.getElementById("book-list");
+	const bookItem = createBookElement(book);
+	bookList.appendChild(bookItem);
+	lib.addBookInLibrary(book);
+}
+
 function clearBookList() {
 	const bookList = document.getElementById("book-list");
 	bookList.replaceChildren();
@@ -23,7 +30,6 @@ function removeBookEl(id, bookEl) {
 function toggleRead(id, isReadEl) {
 	const book = lib.libraryStore.find((b) => b.id === id);
 	book.toggleRead();
-	console.log(lib.libraryStore);
 	isReadEl.textContent = book.isRead ? "has been read" : "to be read";
 }
 export function createBookElement(book) {

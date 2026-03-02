@@ -1,6 +1,6 @@
 export const libraryStore = [];
 
-function Book(author, title, pagesCount, isRead) {
+export function Book(author, title, pagesCount, isRead) {
 	this.id = crypto.randomUUID();
 	this.title = title;
 	this.author = author;
@@ -11,17 +11,18 @@ function Book(author, title, pagesCount, isRead) {
 	};
 }
 
-export function addBookToLibrary(author, title, pagesCount, isRead) {
+export function addBookInLibrary(book) {
+	libraryStore.push(book);
+}
+
+export function createBookInLibrary(author, title, pagesCount, isRead) {
 	const book = new Book(author, title, pagesCount, isRead);
 	libraryStore.push(book);
 }
 
 export function removeBookFromLibrary(id) {
-	console.log(id);
-
 	libraryStore.splice(
 		libraryStore.findIndex((b) => b.id === id),
 		1,
 	);
-	console.log(libraryStore);
 }

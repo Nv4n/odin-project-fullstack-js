@@ -1,9 +1,11 @@
 import * as domLib from "./dom-library.js";
 import * as lib from "./library.js";
+import { addBookForm } from "./book-form.js";
 
 (function () {
+	addBookForm();
 	for (let ind = 1; ind <= 10; ind++) {
-		lib.addBookToLibrary(
+		lib.createBookInLibrary(
 			`Author ${ind}`,
 			`Book ${ind}`,
 			Math.round(Math.random() * 1000) % 500,
